@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+*.env
+
+# Модели
+*.h5
+*.keras
+
+# Системные файлы
+.DS_Store
+Thumbs.db
